@@ -1,0 +1,8 @@
+create_report.js
+generate_screenshots.py
+screenshots/
+reporte_gestion_academica.docx
+__pycache__/
+*.pyc
+.env
+node_modules/
